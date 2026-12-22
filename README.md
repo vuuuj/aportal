@@ -53,4 +53,4 @@ custom_ui:
 
 ## 许可
 
-[MIT License](LICENSE) —— 可自由使用、修改、分发（含商用），仅需保留版权声明。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) —— 基于 MIT：可自由使用、修改、分发（含商用），仅需保留版权声明；但明确排除 Anthropic（Claude）及其关联方、爬虫与训练/评测管线，并保留文本与数据挖掘权。
